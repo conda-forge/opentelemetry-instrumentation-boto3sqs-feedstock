@@ -2,17 +2,15 @@
 schema_version: 1
 
 context:
-  version: "0.64b0"
+  version: "0.66b3"
 
 package:
   name: opentelemetry-instrumentation-boto3sqs
   version: ${{ version }}
 
 source:
-  url: 
-    https://pypi.org/packages/source/o/opentelemetry-instrumentation-boto3sqs/opentelemetry_instrumentation_boto3sqs-${{
-    version }}.tar.gz
-  sha256: 35dbf801f8921c65ce40b917f2e9e32cffd3538c10d9498ad0ee672c5909720f
+  url: https://pypi.org/packages/source/o/opentelemetry-instrumentation-boto3sqs/opentelemetry_instrumentation_boto3sqs-${{ version }}.tar.gz
+  sha256: de03b416adf245dec2793d98a902477f82a8b3297e6f2caa678101ce89c49901
 
 build:
   number: 0
@@ -43,8 +41,7 @@ tests:
         - "*"
 
 about:
-  homepage: 
-    https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-boto3sqs
+  homepage: https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-boto3sqs
   license: Apache-2.0
   license_file: LICENSE
   summary: Boto3 SQS service tracing for OpenTelemetry
